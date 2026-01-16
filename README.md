@@ -1,1 +1,2 @@
-# library
+# mini library project in java vanilla
+

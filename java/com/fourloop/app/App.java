@@ -46,7 +46,6 @@ public class App {
         else if (selected == 3) {
 
             System.out.println("Choose a book:");
-            myLibrary.displayListMembersWithNumerotation();
             myLibrary.displayListBooksWithNumerotation();
 
             System.out.println("Choice:");
@@ -55,7 +54,7 @@ public class App {
 
             System.out.println("Choose a member:");
             myLibrary.displayListMembersWithNumerotation();
-            myLibrary.displayListMembers();
+
 
             System.out.println("Choice:");
             int chosenMember = scanner.nextInt();
